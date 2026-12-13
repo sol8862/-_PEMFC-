@@ -5,13 +5,14 @@ Mao 자료로 학습·검증한 KNN 모델을 Liu 침수 기록에 적용해
 
 ## Google Colab 실행 방법
 
-1. 저장소에서 `25011797박민솔_PEMFC_6s_submission.ipynb`를 다운로드합니다.
-2. Google Colab에서 파일 → 노트북 업로드를 선택해 노트북을 엽니다.
-3. 왼쪽 파일 탭의 기본 작업 폴더 `/content`에
+1. 저장소에서 `25011797박민솔_PEMFC_6s_submission.zip`를 다운로드합니다.
+2. 압축을 풉니다.
+3. Google Colab에서 파일 → 노트북 업로드를 선택해 노트북 `25011797박민솔_PEMFC_6s_submission.ipynb` 을 엽니다.
+4. 왼쪽 파일 탭의 기본 작업 폴더 `/content`에
    `Mao_sensor_data.zip`과 `Liu_experimental_data.xlsx`를 업로드합니다.
    `Mao_sensor_data.zip`은 압축을 풀지 않습니다.
-4. 런타임 → 모두 실행을 누릅니다.
-5. 왼쪽 파일 탭에 생성된 `submission.csv`에서 예측값을,
+5. 런타임 → 모두 실행을 누릅니다.
+6. 왼쪽 파일 탭에 생성된 `submission.csv`에서 예측값을,
    `external_by_record.csv`에서 기록별 평가 결과를 확인합니다.
 
 ## 데이터 출처
